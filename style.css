@@ -1,0 +1,48 @@
+body{
+    margin:0;
+    font-family:Arial;
+    background:#f4f4f4;
+}
+
+header{
+    background:linear-gradient(to right,#001133,#003399);
+    color:white;
+    text-align:center;
+    padding:50px;
+}
+
+.hero{
+    text-align:center;
+    padding:20px;
+}
+
+button{
+    background:#003399;
+    color:white;
+    border:none;
+    padding:10px 15px;
+    border-radius:20px;
+    cursor:pointer;
+}
+
+/* NAVIGATION */
+nav{
+    margin-top:30px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+nav a{
+    color:white;
+    margin:0 35px;
+    text-decoration:none;
+    font-weight:bold;
+    font-size:22px;
+    padding:8px 10px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    opacity:0.7;
+}
