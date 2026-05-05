@@ -4,15 +4,18 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Nikonyxlook | AI Style Assistant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
   <header class="top-header">
-    <nav class="navbar">
+    <nav class="navbar" id="navbar">
       <div class="logo">NX</div>
 
-      <ul class="nav-links">
+      <ul class="nav-links" id="nav-links">
         <li><a href="index.html">Home</a></li>
         <li><a href="pages/features.html">Features</a></li>
         <li><a href="pages/apps.html">App</a></li>
@@ -21,11 +24,18 @@
       </ul>
 
       <a href="#" class="login-btn">Get Started</a>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
     </nav>
 
     <section class="hero">
       <div class="hero-text">
-        <h1>Your Smart AI Wardrobe Assistant</h1>
+        <div class="hero-badge">✦ AI-Powered Fashion</div>
+        <h1>Your Smart AI<br /><span class="gradient-text">Wardrobe Assistant</span></h1>
         <p>
           Nikonyxlook helps you create outfits, manage your wardrobe,
           try looks, save styles, and get AI outfit suggestions.
@@ -49,9 +59,9 @@
           <div class="profile-circle">NX</div>
           <h3>Nikonyxlook</h3>
           <p>Smart wardrobe assistant</p>
-          <div class="mini-card">Create Outfits</div>
-          <div class="mini-card">Saved Outfits</div>
-          <div class="mini-card">Try-On</div>
+          <div class="mini-card">🎨 Create Outfits</div>
+          <div class="mini-card">💾 Saved Outfits</div>
+          <div class="mini-card">👗 Try-On</div>
         </div>
       </div>
     </section>
@@ -59,25 +69,30 @@
 
   <main>
     <section class="features-section">
+      <div class="section-label">What We Offer</div>
       <h2>What Nikonyxlook Can Do</h2>
 
       <div class="features-grid">
         <div class="feature-card">
+          <div class="feature-icon">🤖</div>
           <h3>AI Outfit Suggestions</h3>
           <p>Ask AI to recommend clothes for date, wedding, work, or daily style.</p>
         </div>
 
         <div class="feature-card">
+          <div class="feature-icon">👔</div>
           <h3>Wardrobe Manager</h3>
           <p>Upload and organize your clothes by tops, pants, shoes, and accessories.</p>
         </div>
 
         <div class="feature-card">
+          <div class="feature-icon">🪞</div>
           <h3>Try-On Room</h3>
           <p>Upload your full-body photo and test outfit combinations.</p>
         </div>
 
         <div class="feature-card">
+          <div class="feature-icon">👥</div>
           <h3>Friends Space</h3>
           <p>Share looks, get inspiration, and discover fashion ideas.</p>
         </div>
@@ -85,16 +100,34 @@
     </section>
 
     <section class="cta-section">
-      <h2>Build Your Best Look With AI</h2>
-      <p>Start creating smart outfits today with Nikonyxlook.</p>
-      <a href="#" class="primary-btn">Start Now</a>
+      <div class="cta-inner">
+        <h2>Build Your Best Look With AI</h2>
+        <p>Start creating smart outfits today with Nikonyxlook.</p>
+        <a href="#" class="primary-btn">Start Now →</a>
+      </div>
     </section>
   </main>
 
   <footer>
-    <p>© 2026 Nikonyxlook. All rights reserved.</p>
+    <div class="footer-inner">
+      <div class="footer-logo">NX</div>
+      <p>© 2026 Nikonyxlook. All rights reserved.</p>
+    </div>
   </footer>
 
   <script src="script.js"></script>
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.getElementById('nav-links');
+    hamburger.addEventListener('click', () => {
+      navLinks.classList.toggle('open');
+      hamburger.classList.toggle('active');
+    });
+
+    window.addEventListener('scroll', () => {
+      const navbar = document.getElementById('navbar');
+      navbar.classList.toggle('scrolled', window.scrollY > 20);
+    });
+  </script>
 </body>
 </html>
