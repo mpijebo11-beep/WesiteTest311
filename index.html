@@ -1,33 +1,100 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Home</title>
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nikonyxlook | AI Style Assistant</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
-<header>
-    <h1>Home</h1>
-    <p>Your Smart Wardrobe Assistant</p>
+  <header class="top-header">
+    <nav class="navbar">
+      <div class="logo">NX</div>
 
-    <nav>
-        <a href="../index.html">Home</a>
-        <a href="pages/Features.html">Features</a>
-        <a href="pages/Privacy.html">Privacy</a>
-        <a href="pages/help_center.html">help_center</a>
-        <a href="pages/Contact.html">Contact</a>
-        <a href="pages/Apps.html">Apps</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="pages/features.html">Features</a></li>
+        <li><a href="pages/apps.html">App</a></li>
+        <li><a href="pages/help_center.html">Help</a></li>
+        <li><a href="pages/contact.html">Contact</a></li>
+      </ul>
+
+      <a href="#" class="login-btn">Get Started</a>
     </nav>
-</header>
 
-<section class="hero">
-    <h2>Look Smart With What You Already Have</h2>
-    <p>Create outfits and shop missing items.</p>
-    <button id="startBtn">Start Now</button>
-</section>
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Your Smart AI Wardrobe Assistant</h1>
+        <p>
+          Nikonyxlook helps you create outfits, manage your wardrobe,
+          try looks, save styles, and get AI outfit suggestions.
+        </p>
 
-<script src="script.js"></script>
-</body>
+        <div class="ai-search">
+          <span>NX</span>
+          <input type="text" placeholder="Ask NX for outfit suggestions..." />
+          <button>Search</button>
+        </div>
+
+        <div class="hero-buttons">
+          <a href="#" class="primary-btn">Try Outfit Assistant</a>
+          <a href="pages/features.html" class="secondary-btn">Explore Features</a>
+        </div>
+      </div>
+
+      <div class="phone-preview">
+        <div class="phone-card">
+          <div class="phone-top">NX Style Assistant</div>
+          <div class="profile-circle">NX</div>
+          <h3>Nikonyxlook</h3>
+          <p>Smart wardrobe assistant</p>
+          <div class="mini-card">Create Outfits</div>
+          <div class="mini-card">Saved Outfits</div>
+          <div class="mini-card">Try-On</div>
+        </div>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section class="features-section">
+      <h2>What Nikonyxlook Can Do</h2>
+
+      <div class="features-grid">
+        <div class="feature-card">
+          <h3>AI Outfit Suggestions</h3>
+          <p>Ask AI to recommend clothes for date, wedding, work, or daily style.</p>
+        </div>
+
+        <div class="feature-card">
+          <h3>Wardrobe Manager</h3>
+          <p>Upload and organize your clothes by tops, pants, shoes, and accessories.</p>
+        </div>
+
+        <div class="feature-card">
+          <h3>Try-On Room</h3>
+          <p>Upload your full-body photo and test outfit combinations.</p>
+        </div>
+
+        <div class="feature-card">
+          <h3>Friends Space</h3>
+          <p>Share looks, get inspiration, and discover fashion ideas.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-section">
+      <h2>Build Your Best Look With AI</h2>
+      <p>Start creating smart outfits today with Nikonyxlook.</p>
+      <a href="#" class="primary-btn">Start Now</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Nikonyxlook. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body
 </html>
