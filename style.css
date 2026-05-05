@@ -50,12 +50,27 @@ body {
 
 .login-btn,
 .primary-btn {
-  background: #2f6bff;
   color: white;
   padding: 12px 24px;
   border-radius: 30px;
   text-decoration: none;
   font-weight: bold;
+}
+
+.primary-btn {
+  background: #2f6bff;
+}
+
+.login-btn {
+  background: #ff8a00;
+}
+
+.primary-btn:hover {
+  background: #2157e6;
+}
+
+.login-btn:hover {
+  background: #e67900;
 }
 
 .secondary-btn {
