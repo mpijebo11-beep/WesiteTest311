@@ -62,7 +62,8 @@ body {
 }
 
 .login-btn {
-  background: #ff8a00;
+  background: #020814;
+  border: 2px solid #ff8a00;
 }
 
 .primary-btn:hover {
@@ -70,7 +71,7 @@ body {
 }
 
 .login-btn:hover {
-  background: #e67900;
+  background: #000;
 }
 
 .secondary-btn {
